@@ -1,0 +1,12 @@
+{
+  "appId": "id.masjid.mawaqittv",
+  "appName": "Mawaqit TV",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#090F0D"
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

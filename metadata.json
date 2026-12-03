@@ -1,0 +1,6 @@
+{
+  "name": "Mawaqit TV — Jam Sholat Masjid",
+  "description": "Aplikasi Jam Sholat untuk TV Android dengan jadwal otomatis, notifikasi visual Adzan & Iqamah yang sinkron, serta pengaturan lengkap yang dapat diedit.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
